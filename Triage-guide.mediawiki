@@ -118,6 +118,10 @@ If the user is complaining specifically that Firefox is using too much memory, t
 
 = Classification =
 
+== Regressions ==
+
+=== Talos Regressions ===
+
 == Crashes ==
 
 === Which process ===
