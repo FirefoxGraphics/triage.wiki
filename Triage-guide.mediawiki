@@ -37,7 +37,7 @@ It will not always be clear who should be the first person to investigate an iss
 |-
 | Images || Timothy Nikkel, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1550523 1550523]
 |-
-| Protocols (IPDL) || Kartikaya Gupta, Sotaro Ikeda, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296]
+| Protocols (IPDL) || Kartikaya Gupta, Sotaro Ikeda, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296] [https://bugzilla.mozilla.org/show_bug.cgi?id=1400637 1400637]
 |-
 | Skia || Lee Salzman ||
 |-
