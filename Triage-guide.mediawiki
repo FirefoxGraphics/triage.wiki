@@ -1,0 +1,280 @@
+= Determining priority =
+
+{| class="wikitable"
+|-
+! Priority !! Description
+|-
+| P1 || We must fix this in the current release. This gets the attention of release management.
+|-
+| P2 || We should fix this in either the next, or the following, releases.
+|-
+| P3 || We should fix this, but can ship or have been shipping without. (Backlog)
+|-
+| P5 || We should fix this, but it will likely never be a priority. We accept patches.
+|}
+
+= Who should investigate further =
+
+It will not always be clear who should be the first person to investigate an issue after triage. These alphabetically ordered tables represent a best effort for suggestions for who might be able to help out. It may not be immediately obvious what sorts of issues fall into these categories at first, but you will develop a sense of this over time. Members of the team are encouraged to add themselves and/or update entries as they see fit. If you don't know, just ask Jessie or a random person on the team to help you choose, or worst case, just choose Jeff M (sorry Jeff).
+
+== General ==
+
+{| class="wikitable"
+|-
+! Area !! Suggestions !! Examples
+|-
+| ANGLE || Jeff Gilbert || 
+|-
+| APZ (Scrolling) || Botond Ballo, Kartikaya Gupta ||
+|-
+| Android || Jamie Nicol ||
+|-
+| Canvas || Lee Salzman ||
+|-
+| Color Management || Jeff Muizelaar, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1284225 1284225] [https://bugzilla.mozilla.org/show_bug.cgi?id=1358664 1358664]
+|-
+| Display Lists || Miko Mynttinen || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533815 1533815]
+|-
+| Images || Timothy Nikkel, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1550523 1550523]
+|-
+| Protocols (IPDL) || Kartikaya Gupta, Sotaro Ikeda, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296]
+|-
+| Skia || Lee Salzman ||
+|-
+| Text || ''Jonathan Kew'', Lee Salzman ||
+|-
+| Videos || Sotaro Ikeda || [https://bugzilla.mozilla.org/show_bug.cgi?id=1558100 1558100]
+|-
+| WebGL || Jeff Gilbert ||
+|-
+| WebGPU || Dzmitry Malyshau ||
+|-
+|}
+
+== WebRender ==
+
+{| class="wikitable"
+|-
+! Area !! Suggestions !! Examples
+|-
+| General || Dzmitry Malyshau, Glenn Watson ||
+|-
+| API Integration || Alexis Beingessner, Dzmitry Malyshau ||
+|-
+| Blob images || Jeff Muizelaar, Nicolas Silva || [https://bugzilla.mozilla.org/show_bug.cgi?id=1565231 1565231]
+|-
+| Device Management || Dzmitry Malyshau ||
+|-
+| Document Splitting || Alexis Beingessner || [https://bugzilla.mozilla.org/show_bug.cgi?id=1555977 1555977]
+|-
+| Picture Caching || Glenn Watson || [https://bugzilla.mozilla.org/show_bug.cgi?id=1567472 1567472]
+|-
+| Plane Splitting (3D Context) || Dzmitry Malyshau || [https://bugzilla.mozilla.org/show_bug.cgi?id=1525641 1525641]
+|-
+| Snapping || Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1540200 1540200] [https://bugzilla.mozilla.org/show_bug.cgi?id=1533292 1533292]
+|-
+| Text || Alexis Beingessner, Lee Salzman || [https://bugzilla.mozilla.org/show_bug.cgi?id=1544895 1544895]
+|-
+|}
+
+== Orphaned ==
+
+{| class="wikitable"
+|-
+! Area !! Former Suggestions !! Examples
+|-
+| Off Main Thread Painting (OMTP) || Ryan Hunt ||
+|-
+| Printing || ||
+|-
+|}
+
+= Needinfo vs cc =
+
+Most people receive a significant amount of bugmail, and may well subscribe. It is easy to lose track of merely being cc'ed on a bug. Thus for P1 or P2 bugs, one should always complete triage with a needinfo. If you believe an issue should be a P3 or lower, but have some doubt on whether it should actually be higher priority, or you are otherwise certain about who needs to investigate, then a needinfo is also appropriate.
+
+= Information from the submitter =
+
+== Steps to reproduce (STR) ==
+
+Submissions do not always include a clear STR. Even if the STR is clear, it isn't always obvious what exactly caused them to file the issue, nor may we even be able to reproduce. In such cases, a screen recording may be appropriate to request from the submitter.
+
+== about:support ==
+
+This is a good first bit of information to needinfo the submitter for if they did not provide it at filing. The about:support page contains diagnostic information about the user's hardware and configuration. The most commonly used information will be:
+
+* The version and build ID
+* Extensions
+* Selected compositor
+* GPU and driver identifiers, versions and supported features
+* Decision log
+* Modified preferences
+
+This will all become important if/when someone investigates an issue further, and if we don't get it early on before the submitter loses interests or is unable to reproduce due to a change, we may never.
+
+== about:memory ==
+
+If the user is complaining specifically that Firefox is using too much memory, then having a copy of their memory report may help. For the graphics team, the most important information will typically be in the compositor process, or images in the content process.
+
+= Classification =
+
+== Crashes ==
+
+=== Which process ===
+
+{| class="wikitable"
+|-
+! Process !! Description
+|-
+| Content || Each tab is associated with a content process (it may be shared). This is where web content is parsed appropriately and we build the display lists. Depending the compositor in use, we may perform almost no, or most painting inside this process.
+|-
+| GPU || If in use, this is known as the compositor process. Painting the display list and/or compositing the layers produced in the content process is performed here. If this process crashes, it should recover without more than a flicker from the user's perspective. If it crashes too many times, we will fallback to the main process.
+
+Users are not prompted to submit crash reports for the GPU process, so crashes may be underreported. Typically only users which automatically submit reports will send them.
+|-
+| Main / Browser ||  If the GPU process is disabled, this is also known as the compositor process and will perform similar functions. This is the most privileged process, and thus performs many tasks on behalf of the content and GPU processes. In particular it manages the chrome / UI integration and (re)spawns the GPU and content processes.
+|-
+|}
+
+=== Signature variations ===
+
+There can be multiple unique signatures for the same crash. This may be because we crash in different places for the same reason, or because platforms produce different signatures. Signatures may also morph from build to build as the code related to the crash evolves. Given a crash report, one can examine the stack trace and search for methods higher in the call stack using the proto signature filter.
+
+For example, in [https://bugzilla.mozilla.org/show_bug.cgi?id=1565231 bug 1565231], we have the crash signature <pre>webrender_bindings::moz2d_renderer::{{impl}}::update</pre> observed only on Windows with the following simplified stack trace:
+
+<pre>
+GeckoCrash
+static void gkrust_shared::panic_hook(struct core::panic::PanicInfo*)
+static void core::ops::function::Fn::call<fn(..), (..)>(..)
+static void std::panicking::rust_panic_with_hook()
+static void std::panicking::continue_panic_fmt()
+void std::panicking::begin_panic_fmt()
+static void webrender_bindings::moz2d_renderer::{{impl}}::update(..)
+static void webrender::resource_cache::ResourceCache::pre_scene_building_update(..)
+static bool webrender::render_backend::RenderBackend::process_api_msg(..)
+static void webrender::render_backend::RenderBackend::run(struct webrender::profiler::BackendProfileCounters)
+static void std::sys_common::backtrace::__rust_begin_short_backtrace<closure, ()>(struct closure)
+static void core::ops::function::FnOnce::call_once<closure, ()>(struct closure*)
+static void alloc::boxed::{{impl}}::call_once<(), FnOnce<()>>()
+</pre>
+
+In this case, <pre>webrender::resource_cache::ResourceCache::pre_scene_building_update</pre> would be a good candidate to search for matches to see if there is a signature morph. The search results lead us to discover that <pre>&lt;webrender_bindings::moz2d_renderer::Moz2dBlobImageHandler as webrender_api::image::BlobImageHandler&gt;::update</pre> is a related signature, but this time for Linux.
+
+=== What build introduced the regression ===
+
+When the crash signature field in Bugzilla is populated, it will show a table summarizing the crash frequency for the listed builds and release channels. If this is a recently introduced crash, it may be clear from the table history which build the regression began with.
+
+However just because a crash was first observed in a particular build does not mean that it was the build that introduced the issue. Depending on the reproduction frequency and how actively used the previous builds were, it could easily have been introduced several days prior. Additionally, we may be missing relevant signatures that either platform variations or previous morphs which would reveal an earlier starting point.
+
+Assuming you are unable to reproduce the crash, you can still review the pushlogs for the preceding builds to see if there are any obvious candidates which introduced the regression. You can go from a build ID to a pushlog by visiting https://hg.mozilla.org/mozilla-central/firefoxreleases. Click on the revision of the build ID and from there click on pushlog to previous. This will provide a summary of all new commits in the given build.
+
+=== Exploring metadata ===
+
+When you have a set of crash reports, it can be useful to see if this correlates to a particular configuration. This will help us categorize the bug and potentially aid in reproducing it.
+
+==== General ====
+
+{| class="wikitable"
+|-
+! Field !! Description
+|-
+| Platform Pretty Version || If the signature only happens for a particular OS/version, then it will be evident here. Don't forget about potential variants.
+|-
+| Platform version || Break out minor versions of Windows.
+|-
+| Build ID || Determine when it may have been introduced. Keep in mind your time period restriction in the search. See facet on.
+|-
+| Install time || Proxy to determine how widespread the crash is. Sometimes it is only a handful of installs that produce most of the reports.
+|-
+| Proto signature || If there are multiple crashes with the same signature, this may aid in determining the frequency and better search criteria for the crash you care about.
+|}
+
+==== Hardware ====
+
+{| class="wikitable"
+|-
+! Field !! Description
+|-
+| Adapter vendor ID || Vendor ID of the graphics card in use, e.g. 0x1002 = AMD/ATI, 0x8086 = Intel
+|-
+| Adapter device ID || Device ID of the graphics card in use; note that more popular devices may suggest false correlations
+|-
+| Adapter driver version || Driver version of the graphics card in use; note that more popular devices may suggest false correlations
+|-
+| CPU info || CPU's family, model and stepping
+|-
+| CPU microcode version || Microcode version
+|}
+
+==== Hints ====
+
+{| class="wikitable"
+|-
+! Field !! Description
+|-
+| graphics critical error || sometimes extra logging we added is in here to debug this or related issues; additionally it can give you a sense of if the GPU process crashed before this (the present crash may be the result of a previous recovery or explain why the GPU process or acceleration got disabled)
+|-
+| App notes ||  this contains a bit of random information (explain various codes and modifiers +-?)
+|-
+| Moz crash reason || useful for assertions, sometimes they contain different bits of information, e.g. Rust assertion include the parameters
+|}
+
+==== Security ====
+
+{| class="wikitable"
+|-
+! Field !! Description
+|-
+| Address ||
+* 0xffffffff: When most of the upper bits are set, the address is probably unknown or invalid, not an actual addressed accessed.
+* 0x00000000: When most of the upper bits are clear, it is most likely using a null pointer.
+* 0xe4e4e4e4: This pattern means we likely accessed allocated but uninitialized memory.  Flag the bug as a security issue.
+* 0xe5e5e5e5: This pattern means it is most likely a use after free. Flag the bug as a security issue.
+|}
+
+==== Restricted ====
+
+These fields are restricted to those who requested special permissions.
+
+{| class="wikitable"
+|-
+! Field !! Description
+|-
+| User comments || Extra details the user supplied at the time of the crash. E.g. Crashed when I hovered over this part of the page.
+|-
+| Email || Occasionally provided, allows us to follow up about the crash. E.g. May be useful if particular users frequently encounter the crash and are able to find a regression window.
+|-
+| URL || Find potential websites where the crash can be reproduced. Note that this is may just be correlated with how popular a website is rather than it being a good candidate for reproduction. Try a few different URLs and be mindful of what you share from this. URLs can sometimes contain personally identifiable data.
+|}
+
+=== Facet on ===
+
+Explain facet on from search results to allow for discovering the first build (useful if Bugzilla crash history summary is too fresh for a crash that is much older)
+
+=== Related bugs ===
+
+The Bugzilla tab on the report will show all bugs which have the same signature in its crash signatures field. This is useful to check in case there are duplicates which have already been triaged and/or investigated.
+
+=== Missing reports ===
+
+If the report is new, it may not have been processed yet (mostly likely you got there because the crash report is your own). If the report is older than 6 months, it may have been purged and unrecoverable. Please keep this in mind if you are trying to determine a crash window from the first build ID in which it was reproduced.
+
+=== No report mentioned ===
+
+Occasionally a user will file a report about a crash, but neglects to attach a crash report URL to the bug. In that case all we can do is ask. They can find their recent submitted and unsubmitted crash reports if they go to about:crashes.
+
+== Fuzzing ==
+== Security ==
+
+Mention special addresses in crashes, other criteria to flag as security bug
+
+== Intermittents ==
+== Web compat ==
+
+Point to example bugs
+
+== Performance ==
+
+Point to profiler
+
+== Correctness ==
