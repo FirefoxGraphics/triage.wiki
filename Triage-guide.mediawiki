@@ -166,13 +166,21 @@ static void alloc::boxed::{{impl}}::call_once<(), FnOnce<()>>()
 
 In this case, <pre>webrender::resource_cache::ResourceCache::pre_scene_building_update</pre> would be a good candidate to search for matches to see if there is a signature morph. The search results lead us to discover that <pre>&lt;webrender_bindings::moz2d_renderer::Moz2dBlobImageHandler as webrender_api::image::BlobImageHandler&gt;::update</pre> is a related signature, but this time for Linux.
 
-=== What build introduced the regression ===
+=== What commit caused it ===
+
+Assuming you are unable to reproduce the crash, you still have some options on finding a first guess.
+
+==== Using pushlogs ====
 
 When the crash signature field in Bugzilla is populated, it will show a table summarizing the crash frequency for the listed builds and release channels. If this is a recently introduced crash, it may be clear from the table history which build the regression began with.
 
 However just because a crash was first observed in a particular build does not mean that it was the build that introduced the issue. Depending on the reproduction frequency and how actively used the previous builds were, it could easily have been introduced several days prior. Additionally, we may be missing relevant signatures that either platform variations or previous morphs which would reveal an earlier starting point.
 
-Assuming you are unable to reproduce the crash, you can still review the pushlogs for the preceding builds to see if there are any obvious candidates which introduced the regression. You can go from a build ID to a pushlog by visiting https://hg.mozilla.org/mozilla-central/firefoxreleases. Click on the revision of the build ID and from there click on pushlog to previous. This will provide a summary of all new commits in the given build.
+You can go from a build ID to a pushlog by visiting https://hg.mozilla.org/mozilla-central/firefoxreleases. Click on the revision of the build ID and from there click on pushlog to previous. This will provide a summary of all new commits in the given build.
+
+==== Using blame ====
+
+Crashes usually have an acceptable backtrace. Use searchfox's blame integration to find out when relevant lines were added or modified. If the modifications coincide with the crash appearance, then you may be able to pinpoint a particular commit and author.
 
 === Exploring metadata ===
 
