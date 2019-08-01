@@ -122,6 +122,14 @@ If the problem is with a particular element on the page, it may be useful to fla
 
 The submitter sometimes mentions whether or not it happens to them in another browser. This is a good point of comparison. If you can reproduce in Firefox, does it reproduce with Chrome or Safari? If you can, this does not mean we don't have a bug -- consistency may be a sign that either the standard or WPT tests fell short, or the submitter is mistaken.
 
+== Common configurations to try ==
+
+* WebRender vs Basic vs Direct2D drawing vs OpenGL/Direct3D compositing
+* WebRender picture caching vs not
+* WebRender document splitting vs not
+* If accelerated and you have multiple GPUs, NVIDIA vs Intel vs AMD/ATI
+* Linux vs Windows vs OSX
+
 = Classification =
 
 == Regressions ==
