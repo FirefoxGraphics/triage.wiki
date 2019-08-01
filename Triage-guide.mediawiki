@@ -299,3 +299,7 @@ If the user is complaining specifically that Firefox is using too much memory, t
 == Correctness ==
 
 === Web compat ===
+
+=== Flickering ===
+
+=== Missing elements ===
