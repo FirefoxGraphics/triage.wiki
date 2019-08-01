@@ -93,13 +93,13 @@ It will not always be clear who should be the first person to investigate an iss
 
 Most people receive a significant amount of bugmail, and may well subscribe. It is easy to lose track of merely being cc'ed on a bug. Thus for P1 or P2 bugs, one should always complete triage with a needinfo. If you believe an issue should be a P3 or lower, but have some doubt on whether it should actually be higher priority, or you are otherwise certain about who needs to investigate, then a needinfo is also appropriate.
 
-= Information from the submitter =
+= First steps =
 
 == Steps to reproduce (STR) ==
 
 Submissions do not always include a clear STR. Even if the STR is clear, it isn't always obvious what exactly caused them to file the issue, nor may we even be able to reproduce. In such cases, a screen recording may be appropriate to request from the submitter.
 
-== about:support ==
+== Collecting about:support ==
 
 This is a good first bit of information to needinfo the submitter for if they did not provide it at filing. The about:support page contains diagnostic information about the user's hardware and configuration. The most commonly used information will be:
 
@@ -112,9 +112,11 @@ This is a good first bit of information to needinfo the submitter for if they di
 
 This will all become important if/when someone investigates an issue further, and if we don't get it early on before the submitter loses interests or is unable to reproduce due to a change, we may never.
 
-== about:memory ==
+== Duplicates and related bugs ==
 
-If the user is complaining specifically that Firefox is using too much memory, then having a copy of their memory report may help. For the graphics team, the most important information will typically be in the compositor process, or images in the content process.
+== Inspector ==
+
+If the problem is with a particular element on the page, it may be useful to flag or confirm what kind of element it is. This is pretty easy to confirm using the inspector.
 
 = Classification =
 
@@ -281,6 +283,10 @@ Mention special addresses in crashes, other criteria to flag as security bug
 === Perfherder Regressions ===
 
 Typically these are mostly self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. The primary task is to set the priority.
+
+== Memory ==
+
+If the user is complaining specifically that Firefox is using too much memory, then having a copy of their memory report from about:memory may help. For the graphics team, the most important information will typically be in the compositor process, or images in the content process.
 
 == Correctness ==
 
