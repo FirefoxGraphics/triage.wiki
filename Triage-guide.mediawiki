@@ -315,3 +315,17 @@ If the user is complaining specifically that Firefox is using too much memory, t
 === Flickering ===
 
 === Missing elements ===
+
+= Issue-Specific Details =
+
+== Logging ==
+
+MOZ_LOG
+
+=== Images ===
+
+imgRequest, PNGDecoder, etc
+
+== WebRender ==
+
+[https://github.com/servo/webrender/wiki/Debugging-WebRender Capturing traces, draw calls, etc]
