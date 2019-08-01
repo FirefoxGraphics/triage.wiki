@@ -118,6 +118,10 @@ This will all become important if/when someone investigates an issue further, an
 
 If the problem is with a particular element on the page, it may be useful to flag or confirm what kind of element it is. This is pretty easy to confirm using the inspector.
 
+== Does it happen in Chrome/Safari ==
+
+The submitter sometimes mentions whether or not it happens to them in another browser. This is a good point of comparison. If you can reproduce in Firefox, does it reproduce with Chrome or Safari? If you can, this does not mean we don't have a bug -- consistency may be a sign that either the standard or WPT tests fell short, or the submitter is mistaken.
+
 = Classification =
 
 == Regressions ==
