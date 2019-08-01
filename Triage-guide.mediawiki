@@ -120,7 +120,11 @@ If the user is complaining specifically that Firefox is using too much memory, t
 
 == Regressions ==
 
-=== Talos Regressions ===
+=== Mozregression ===
+
+=== Perfherder Regressions ===
+
+Typically these are mostly self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. The primary task is to set the priority.
 
 == Crashes ==
 
