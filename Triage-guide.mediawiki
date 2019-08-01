@@ -122,10 +122,6 @@ If the user is complaining specifically that Firefox is using too much memory, t
 
 === Mozregression ===
 
-=== Perfherder Regressions ===
-
-Typically these are mostly self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. The primary task is to set the priority.
-
 == Crashes ==
 
 === Which process ===
@@ -277,12 +273,15 @@ Occasionally a user will file a report about a crash, but neglects to attach a c
 Mention special addresses in crashes, other criteria to flag as security bug
 
 == Intermittents ==
-== Web compat ==
-
-Point to example bugs
 
 == Performance ==
 
-Point to profiler
+=== Profiler ===
+
+=== Perfherder Regressions ===
+
+Typically these are mostly self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. The primary task is to set the priority.
 
 == Correctness ==
+
+=== Web compat ===
