@@ -284,7 +284,7 @@ Mention special addresses in crashes, other criteria to flag as security bug
 
 Typically these are mostly self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. The primary task is to set the priority.
 
-== Memory ==
+=== Memory ===
 
 If the user is complaining specifically that Firefox is using too much memory, then having a copy of their memory report from about:memory may help. For the graphics team, the most important information will typically be in the compositor process, or images in the content process.
 
