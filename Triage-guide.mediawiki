@@ -101,7 +101,7 @@ Submissions do not always include a clear STR. Even if the STR is clear, it isn'
 
 == Collecting about:support ==
 
-This is a good first bit of information to needinfo the submitter for if they did not provide it at filing. The about:support page contains diagnostic information about the user's hardware and configuration. The most commonly used information will be:
+This is a good first bit of information to needinfo the submitter for if they did not provide it at filing, preferably as a text file attachment. The about:support page contains diagnostic information about the user's hardware and configuration. The most commonly used information will be:
 
 * The version and build ID
 * Extensions
