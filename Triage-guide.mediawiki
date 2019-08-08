@@ -113,6 +113,7 @@ This is a good first bit of information to needinfo the submitter for if they di
 * Extensions
 * Selected compositor
 * GPU and driver identifiers, versions and supported features
+* Color profile
 * Decision log
 * Modified preferences
 
