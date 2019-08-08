@@ -15,7 +15,9 @@
 
 = Who should investigate further =
 
-It will not always be clear who should be the first person to investigate an issue after triage. These alphabetically ordered tables represent a best effort for suggestions for who might be able to help out. It may not be immediately obvious what sorts of issues fall into these categories at first, but you will develop a sense of this over time. Members of the team are encouraged to add themselves and/or update entries as they see fit. If you don't know, just ask Jessie or a random person on the team to help you choose, or worst case, just choose Jeff M (sorry Jeff).
+It will not always be clear who should be the first person to investigate an issue after triage. These alphabetically ordered tables represent a best effort for suggestions for who might be able to help out. It may not be immediately obvious what sorts of issues fall into these categories at first, but you will develop a sense of this over time.
+
+If you don't know, just ask Jessie or a random person on the team to help you choose, or worst case, just choose Jeff M (sorry Jeff). Members of the team are encouraged to add themselves and/or update entries as they see fit, but particularly when this list was insufficient and you sought help in the selection. This list is expected to evolve as our projects and priorities evolve.
 
 == General ==
 
