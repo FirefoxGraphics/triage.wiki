@@ -97,7 +97,7 @@ Most people receive a significant amount of bugmail, and may well subscribe. It 
 
 = Aging =
 
-If you are uncertain about how to move forward with a bug, it can sometimes help to wait a few days. Sometimes others (in and outside the team) will discover it and provide additional context allowing it to proceed. While we need to be timely, there is no need to be unnecessarily aggressive in clearing out your queue as soon as a bug enters it.
+If you are uncertain about how to move forward with a bug, it can sometimes help to wait a few days. Others (in and outside the team) may discover it and provide additional context allowing it to proceed. While we need to be timely, there is no need to be unnecessarily aggressive in clearing out your queue as soon as a bug enters it.
 
 = First steps =
 
@@ -124,7 +124,7 @@ Often a bug may be filed and it is actually a duplicate of an existing bug. You 
 
 == Inspector ==
 
-If the problem is with a particular element on the page, it may be useful to flag or confirm what kind of element it is. This is pretty easy to confirm using the inspector.
+If the problem is with a particular element on the page, it may be useful to flag or confirm what kind of element it is, and what styles are applied to it. This is pretty easy to confirm using the inspector. Just right click the element, and select "Insert Element."
 
 == Does it happen in Chrome/Safari ==
 
