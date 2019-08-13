@@ -163,7 +163,7 @@ The submitter sometimes mentions whether or not it happens to them in another br
 |-
 | GPU || If in use, this is known as the compositor process. Painting the display list and/or compositing the layers produced in the content process is performed here. If this process crashes, it should recover without more than a flicker from the user's perspective. If it crashes too many times, we will fallback to the main process.
 
-Users are not prompted to submit crash reports for the GPU process, so crashes may be underreported. Typically only users which automatically submit reports will send them.
+Users are not prompted to submit crash reports for the GPU process, so crashes may be under reported. Typically only users which automatically submit reports will send them.
 |-
 | Main / Browser ||  If the GPU process is disabled, this is also known as the compositor process and will perform similar functions. This is the most privileged process, and thus performs many tasks on behalf of the content and GPU processes. In particular it manages the chrome / UI integration and (re)spawns the GPU and content processes.
 |-
@@ -354,11 +354,27 @@ If the user is indicates that Firefox is using too much memory, then having a co
 
 == Logging ==
 
-MOZ_LOG
+MOZ_LOG lines are littered throughout the codebase, which outputs to the console when enabled. Some components produce more logging than others. To enable, set the environment variable: <pre>MOZ_LOG="module1:5,module2:5,.."</pre>
+
+5 represents the log level, and is the highest, but most of the time you can just turn it all on and sort through it later.
 
 === Images ===
 
-imgRequest, PNGDecoder, etc
+{| class="wikitable"
+|-
+! Log Module !! Description
+|-
+| imgRequest || Network cache
+|-
+| BMPDecoder || BMP decoder
+|-
+| JPEGDecoder, JPEGDecoderAccounting || JPEG decoder
+|-
+| PNGDecoder, PNGDecoderAccounting || PNG decoder
+|-
+| WebPDecoder || WebP decoder
+|-
+|}
 
 == WebRender ==
 
