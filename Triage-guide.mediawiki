@@ -294,7 +294,11 @@ These fields are restricted to those who requested special permissions.
 
 === Facet on ===
 
-Explain facet on from search results to allow for discovering the first build (useful if Bugzilla crash history summary is too fresh for a crash that is much older)
+If you perform a super search for a crash signature, under More Options, you are able to select properties to facet the search upon. Add "build id" to the list of facets, ensure that your time period is broad (e.g. 3-6 months), and submit the search. Now in addition to the default Crash Reports and Signatures facets, you now have a Build id facet. Clicking on that tab will show the frequency of crashes for each build, and you can sort the list by the build id. This will allow you to easily discover the first build where we began to receive crash reports.
+
+Look at the result for [https://crash-stats.mozilla.org/search/?signature=~%3Cwebrender_bindings%3A%3Amoz2d_renderer%3A%3AMoz2dBlobImageHandler%20as%20webrender_api%3A%3Aimage%3A%3ABlobImageHandler%3E%3A%3Aupdate&date=%3E%3D2019-05-13T17%3A13%3A00.000Z&date=%3C2019-08-13T17%3A13%3A00.000Z&_facets=signature&_facets=build_id&_sort=-date&_columns=date&_columns=signature&_columns=product&_columns=version&_columns=build_id&_columns=platform#facet-build_id bug 1565231]. It is quite obvious based on the high volume that the signature was introduced in build 20190711095112, which happens to be the same build the [https://hg.mozilla.org/mozilla-central/rev/5c88b35cc6f5 regressing change] was landed in.
+
+This is particularly useful when the crash summary in Bugzilla is too new, with very recent builds, to discover when the crash was actually introduced.
 
 === Related bugs ===
 
