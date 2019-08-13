@@ -388,4 +388,4 @@ MOZ_LOG lines are littered throughout the codebase, which outputs to the console
 
 == WebRender ==
 
-[https://github.com/servo/webrender/wiki/Debugging-WebRender Capturing traces, draw calls, etc]
+There is a [https://github.com/servo/webrender/wiki/Debugging-WebRender detailed guide] on debugging issues in WebRender on its wiki.
