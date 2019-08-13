@@ -306,11 +306,11 @@ Occasionally a user will file a report about a crash, but neglects to attach a c
 
 == Fuzzing ==
 
-Various fuzzing tools are used by our security teams to find crashes and assertions tripped by automated inputs. [https://bugzilla.mozilla.org/show_bug.cgi?id=Fuzz The fuzzing metabug] contains a list of lists of bugs sorted by each tool.
+Various fuzzing tools are used by our security teams to find crashes and assertions tripped by automated inputs. [https://bugzilla.mozilla.org/show_bug.cgi?id=Fuzz The fuzzing metabug] contains a list of lists of bugs sorted by each tool. These will not usually have a crash signature associated with them, but it is prudent to check the crash reports for similar signatures if you suspect this may be happening in the wild.
 
 == Security ==
 
-Mention special addresses in crashes, other criteria to flag as security bug
+Access to security bugs are restricted to those with the appropriate permissions, or are included on the cc list for the bug. If you have decided an unrestricted graphics bug should be flagged as a security issue, please check "Security-Sensitive Graphics Bug" in Security section of the Bugzilla page.
 
 == Intermittents ==
 
@@ -336,11 +336,11 @@ Specifically for graphics issues, there are particular threads we may care about
 
 === Perfherder Regressions ===
 
-Typically these are mostly self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. The primary task is to set the priority.
+Our test automation contains performance tests and sometimes we regress them. Typically these are self triaged, as they are filed by the sheriffs with a particular commit identified as the source of the regression. We often just need to set the priority appropriately.
 
 === Memory ===
 
-If the user is complaining specifically that Firefox is using too much memory, then having a copy of their memory report from about:memory may help. For the graphics team, the most important information will typically be in the compositor process, or images in the content process.
+If the user is indicates that Firefox is using too much memory, then having a copy of their memory report from about:memory may help. For the graphics team, the most important information will typically be in the compositor process, or images in the content process.
 
 == Correctness ==
 
