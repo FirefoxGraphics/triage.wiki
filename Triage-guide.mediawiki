@@ -149,7 +149,11 @@ The submitter sometimes mentions whether or not it happens to them in another br
 
 == Regressions ==
 
+A large number of bug reports are actually regressions. Identifying the regressing commit is important for finding the root cause and the person best suited to investigate further.
+
 === Mozregression ===
+
+[https://mozilla.github.io/mozregression/quickstart.html Mozregression] is a tool to bisect our build history to find what build introduced a regression (or a fix). If you are able to reproduce the problem, then quickly check to see if it can be reproduced in an older build using Mozregression -- if not, then finding the offending change will greatly increase your odds of sending the bug to the right person.
 
 == Crashes ==
 
