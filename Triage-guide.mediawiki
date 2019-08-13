@@ -125,11 +125,17 @@ Often a bug may be filed and it is actually a duplicate of an existing bug. You 
 
 == Inspector ==
 
-If the problem is with a particular element on the page, it may be useful to flag or confirm what kind of element it is, and what styles are applied to it. This is pretty easy to confirm using the inspector. Just right click the element, and select "Insert Element."
+If the problem is with a particular element on the page, it may be useful to flag or confirm what kind of element it is, and what styles are applied to it. This is pretty easy to confirm using the inspector. Just right click the element, and select "Insert Element." Some properties to take note of:
+
+* Transforms
+* Animations
+* Size
+* Margins
+* Padding
 
 == Does it happen in Chrome/Safari ==
 
-The submitter sometimes mentions whether or not it happens to them in another browser. This is a good point of comparison. If you can reproduce in Firefox, does it reproduce with Chrome or Safari? If you can, this does not mean we don't have a bug -- consistency may be a sign that either the standard or WPT tests fell short, or the submitter is mistaken.
+The submitter sometimes mentions whether or not it happens to them in another browser. This is a good point of comparison. If you can reproduce in Firefox, does it reproduce with Chrome or Safari? If you can, this does not mean we don't have a bug -- consistency may be a sign that either the standard or web platform tests fell short, or the submitter is mistaken.
 
 == Common configurations to try ==
 
@@ -299,6 +305,9 @@ If the report is new, it may not have been processed yet (mostly likely you got 
 Occasionally a user will file a report about a crash, but neglects to attach a crash report URL to the bug. In that case all we can do is ask. They can find their recent submitted and unsubmitted crash reports if they go to about:crashes.
 
 == Fuzzing ==
+
+Various fuzzing tools are used by our security teams to find crashes and assertions tripped by automated inputs. [https://bugzilla.mozilla.org/show_bug.cgi?id=Fuzz The fuzzing metabug] contains a list of lists of bugs sorted by each tool.
+
 == Security ==
 
 Mention special addresses in crashes, other criteria to flag as security bug
@@ -308,6 +317,22 @@ Mention special addresses in crashes, other criteria to flag as security bug
 == Performance ==
 
 === Profiler ===
+
+[https://profiler.firefox.com/ The profiler] collects traces to give us an idea where our execution time is being spent. [https://profiler.firefox.com/docs/#/ The profiler documentation] explains how to use the profiler web app after collecting a trace, as well as platform specific details for Android, where we have some special needs, and Linux, where we have additional options such as using the command line tool perf. When a user is encountering performance issues we are unable to reproduce with a similar platform/configuration, it can be useful to ask them to follow the instructions for the profiler and attach a trace to the bug report.
+
+Specifically for graphics issues, there are particular threads we may care about and may want to request someone reproducing the issue to add them to the thread filter:
+
+* GeckoMain (main thread, builds the display list, along with many other non-graphics tasks)
+* Compositor (handles all of our IPC in the compositor process, along with many other graphics tasks)
+* WebRender
+** WRSceneBuilder (scene building)
+** WRRenderBackend (frame building)
+** WRWorker (typically blob images)
+* Non-WebRender
+** PaintThread (OMTP)
+* Images
+** ImgDecoder (image decode pool)
+** ImageIO (image buffering thread)
 
 === Perfherder Regressions ===
 
