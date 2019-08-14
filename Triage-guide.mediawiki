@@ -392,6 +392,8 @@ If the user is indicates that Firefox is using too much memory, then having a co
 
 === Flickering ===
 
+Note that one or two flickers which then stop may be caused by a GPU process crash, and the flicker is caused by the crash and subsequent recovery not being entirely seamless. Or the GPU process crashes and we fallback to basic which does not suffer from the flickering. Reviewing about:crashes for new entries after reproducing should quickly confirm or deny this if suspected.
+
 === Missing elements ===
 
 = Issue-Specific Details =
