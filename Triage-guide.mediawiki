@@ -301,7 +301,7 @@ When you have a set of crash reports, it can be useful to see if this correlates
 
 ==== Restricted ====
 
-These fields are restricted to those who requested special permissions.
+These fields are restricted to those who requested special permissions. Andrew, Jeff M or anyone on the release management team (Marcia Knous, Liz Henry, Julien Cristau, RyanVM) should be able to help you out if you think it would be useful.
 
 {| class="wikitable"
 |-
