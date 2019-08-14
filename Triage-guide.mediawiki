@@ -1,3 +1,7 @@
+= Schedule =
+
+See [https://firefoxgraphics.github.io/triage/ the triage schedule] to get an overview of who is responsible for triage this week, and how we did with past bugs.
+
 = Determining priority =
 
 {| class="wikitable"
