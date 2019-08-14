@@ -108,6 +108,7 @@ These are some shared queries that may help you find related bugs, duplicates, a
 === Recently modified and within a graphics component ===
 
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-duplicates&sharer_id=505306 Closed as duplicates]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-meta&sharer_id=505306 Meta bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p1&sharer_id=505306 Unassigned P1 bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p2&sharer_id=505306 Unassigned P2 bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p3&sharer_id=505306 Unassigned P3 bugs]
