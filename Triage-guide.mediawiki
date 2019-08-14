@@ -95,11 +95,11 @@ If you don't know, just ask Jessie or a random person on the team to help you ch
 |-
 |}
 
-== Recent bugs ==
+= Recent bugs =
 
 These are some shared queries that may help you find related bugs, duplicates, aid in determining priority or the best person to investigate further:
 
-=== Recently modified and assigned within the team ===
+== Recently modified and assigned within the team ==
 
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent&sharer_id=505306&list_id=14850797 All]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-closed&sharer_id=505306 Closed bugs]
@@ -109,7 +109,7 @@ These are some shared queries that may help you find related bugs, duplicates, a
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p3&sharer_id=505306 P3 bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p5&sharer_id=505306 P5 bugs]
 
-=== Recently modified and within a graphics component ===
+== Recently modified and within a graphics component ==
 
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-duplicates&sharer_id=505306 Closed as duplicates]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-meta&sharer_id=505306 Meta bugs]
