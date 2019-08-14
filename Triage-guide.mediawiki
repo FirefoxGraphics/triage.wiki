@@ -121,6 +121,10 @@ Most people receive a significant amount of bugmail, and may well subscribe to m
 
 If you are uncertain about how to move forward with a bug, it can sometimes help to wait a few days. Others (in and outside the team) may discover it and provide additional context allowing it to proceed. While we need to be timely, there is no need to be unnecessarily aggressive in clearing out your queue as soon as a bug enters it.
 
+== Are We Triaged Yet ==
+
+The caveat is that if any of our components are on the Pending Untriaged sections of [https://are-we-triaged-yet.herokuapp.com/ the leaderboard], we would like to get off as soon as possible. There are regular reviews said lists, and it invites scrutiny if we find ourselves on it.
+
 = First steps =
 
 == Steps to reproduce (STR) ==
