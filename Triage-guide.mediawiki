@@ -39,15 +39,15 @@ If you don't know, just ask Jessie or a random person on the team to help you ch
 |-
 | Color Management || Jeff Muizelaar, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1284225 1284225] [https://bugzilla.mozilla.org/show_bug.cgi?id=1358664 1358664]
 |-
-| Compositing || Sotaro Ikeda, ''Markus Stange''
+| Compositing || Sotaro Ikeda, ''Markus Stange'' ||
 |-
 | Display Lists || Miko Mynttinen || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533815 1533815]
 |-
 | Images || Timothy Nikkel, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1550523 1550523]
+|- 
+| Linux || Andrew Osmond, ''Martin Stransky'' ||
 |-
-| Linux || Andrew Osmond, ''Martin Stransky''
-|-
-| MacOS || ''Markus Stange''
+| MacOS || Jeff Muizelaar ''Markus Stange'' ||
 |-
 | Protocols (IPDL) || Kartikaya Gupta, Sotaro Ikeda, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296] [https://bugzilla.mozilla.org/show_bug.cgi?id=1400637 1400637]
 |-
@@ -61,7 +61,7 @@ If you don't know, just ask Jessie or a random person on the team to help you ch
 |-
 | WebGPU || Dzmitry Malyshau ||
 |-
-| Windows || Sotaro Ikeda
+| Windows || Sotaro Ikeda ||
 |-
 |}
 
