@@ -133,6 +133,8 @@ Most people receive a significant amount of bugmail, and may well subscribe to m
 
 There is a [https://bugzilla.mozilla.org/describekeywords.cgi list of keywords and definitions on Bugzilla.]
 
+More information on when to apply or how to use them can be found on the [https://wiki.mozilla.org/Platform/GFX/TriageSchedule#Keywords Gfx Triage Schedule wiki page].
+
 = Aging =
 
 If you are uncertain about how to move forward with a bug, it can sometimes help to wait a few days. Others (in and outside the team) may discover it and provide additional context allowing it to proceed. While we need to be timely, there is no need to be unnecessarily aggressive in clearing out your queue as soon as a bug enters it.
