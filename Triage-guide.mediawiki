@@ -438,15 +438,15 @@ MOZ_LOG lines are littered throughout the codebase, which outputs to the console
 
 =WebRender=
 
-===Debugging WebRender===
+==Debugging WebRender==
 There is a [https://github.com/servo/webrender/wiki/Debugging-WebRender detailed guide] on debugging issues in WebRender on its wiki.
 
-===Triaging WebRender Bugs===
+==Triaging WebRender Bugs==
 
 = Frequently asked questions =
-=== Reporter reports the issue is no longer reproducible ===
+==Reporter reports the issue is no longer reproducible==
 When we do not know the exact code that fixed an issue, we don't mark it as FIXED. In this case we use WORKSFORME to indicate the issue is not longer reproducible.
 
-=== Low frequency crashes that can't be reproduced ===
+==Low frequency crashes that can't be reproduced==
 When a crash is not reproducible and can't be pinpointed as fixed, we want to keep our eye on it to ensure the frequency doesn't spike up. Therefore we add a blocking tag so the crash can be reviewed again at a later date.
 For example: a crash in webrender will be tagged with wr-71 to ensure it gets reviewed before FF 71 release.
