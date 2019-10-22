@@ -11,9 +11,7 @@ Some guidelines:
 * This is about noticing things sooner.
 * This is about asking the bug author for info that may be missing or would help with the triage.
 * This is about asking for a regression range, or even getting one if you can reproduce the problem and you have time.
-* This is about CC-ing the people on the team (or elsewhere) you’re guessing could shed more light on the issue.
-* This is about doing an occasional needinfo, and should be reserved for what you deem is a high priority.
-* Some types of bugs would be handled outside of this triage process; for example, intermittent test errors can get the priority set with a quick check if it's something obvious, not really spending time to resolve the issue if it takes a larger effort.
+* This is about finding people who might know more/be able to help if something is important
 
 = Schedule =
 
