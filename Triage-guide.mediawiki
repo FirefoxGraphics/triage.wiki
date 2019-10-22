@@ -451,6 +451,19 @@ To find out where we have enabled WebRender check out: www.arewewebrenderyet.com
 For upcoming specific shipping targets view: https://wiki.mozilla.org/Platform/GFX/WebRender_Planning
 And if you think this looks out of date or is missing anything ping @jbonisteel.
 
+==Tracking Bugs==
+
+We also have tracking bugs set up for some of the platforms we want to target and other important categories we want to track (such as performance). Please also add the appropriate tracking bug as you are doing your triage:
+
+* wr-intel
+* wr-android
+* wr-android-mvp
+* wr-mac
+* wr-linux
+* wr-perf
+* wr-snap 
+* slow-frames
+
 = Frequently asked questions =
 ==Reporter reports the issue is no longer reproducible==
 When we do not know the exact code that fixed an issue, we don't mark it as FIXED. In this case we use WORKSFORME to indicate the issue is not longer reproducible.
