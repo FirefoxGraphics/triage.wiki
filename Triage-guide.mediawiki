@@ -482,6 +482,8 @@ And if you think this looks out of date or is missing anything ping @jbonisteel.
 
 We have per-release metabugs that we are using to keep on top of bugs that we would like to fix for each release. Those are wr-71, wr-72, etc. Bugs blocking those metabugs will get regularly reviewed and triaged further based on importance. 
 
+The same guidelines for prioritization in terms of whether something should be a P1-P5 apply to WebRender. As in, if you mark a bug as P1 in wr-71, that means it must get fixed for that release and would be considered a blocker. 
+
 ==Tracking Bugs==
 
 We also have tracking bugs set up for some of the platforms we want to target and other important categories we want to track (such as performance). Please also add the appropriate tracking bug as you are doing your triage and please add more tracking bugs to this list if you create any:
