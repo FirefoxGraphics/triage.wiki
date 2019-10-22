@@ -443,6 +443,11 @@ There is a [https://github.com/servo/webrender/wiki/Debugging-WebRender detailed
 
 ==Triaging WebRender Bugs==
 
+===How to Prioritize WebRender Bugs===
+As of March 2019, we started including WebRender bugs as part of our GFX triage process. Bugs impacting platforms where we have shipped WR, or are planning to do so soon, are the most important.
+
+To find out where we have enabled WebRender view [www.arewewebrenderyet.com]
+
 = Frequently asked questions =
 ==Reporter reports the issue is no longer reproducible==
 When we do not know the exact code that fixed an issue, we don't mark it as FIXED. In this case we use WORKSFORME to indicate the issue is not longer reproducible.
