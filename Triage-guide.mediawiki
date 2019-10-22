@@ -131,7 +131,19 @@ Most people receive a significant amount of bugmail, and may well subscribe to m
 
 = Keywords =
 
-There is a [https://bugzilla.mozilla.org/describekeywords.cgi list of keywords and definitions on Bugzilla.]
+Add relevant keywords to the bug. There is a [https://bugzilla.mozilla.org/describekeywords.cgi list of keywords and definitions on Bugzilla.]
+
+Some particularly relevant/common keywords:
+
+* "crash" if it's a crash;
+* "hang" if it's a hang;
+* "perf" if it's a performance related issue;
+* "reproducible" if it's reproducible
+* "feature" if it's new code, doing something that wasn't done before; note that a "feature" can block a "crash", we want a wide definition;
+* "regression" 
+* "regessionwindow-wanted" if it is a regression and where it happens needs to be tracked down
+
+
 
 More information on when to apply or how to use them can be found on the [https://wiki.mozilla.org/Platform/GFX/TriageSchedule#Keywords Gfx Triage Schedule wiki page].
 
