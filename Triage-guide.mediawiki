@@ -446,7 +446,10 @@ There is a [https://github.com/servo/webrender/wiki/Debugging-WebRender detailed
 ===How to Prioritize WebRender Bugs===
 As of March 2019, we started including WebRender bugs as part of our GFX triage process. Bugs impacting platforms where we have shipped WR, or are planning to do so soon, are the most important.
 
-To find out where we have enabled WebRender view [www.arewewebrenderyet.com]
+To find out where we have enabled WebRender check out: www.arewewebrenderyet.com
+
+For upcoming specific shipping targets view: https://wiki.mozilla.org/Platform/GFX/WebRender_Planning
+And if you think this looks out of date or is missing anything ping @jbonisteel.
 
 = Frequently asked questions =
 ==Reporter reports the issue is no longer reproducible==
