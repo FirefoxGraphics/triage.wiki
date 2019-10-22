@@ -1,3 +1,9 @@
+= Goals and Guidelines of Triage = 
+
+The overall goal of doing triage is to make sure we don’t miss something important, completely or until “late”, and also notice any trends we may have with crashes or intermittent failures, or in any particular areas of the code. The idea is to categorize the bugs as they come in so that we know which ones need a jump on, which ones can wait a bit, maybe ask for some information that is missing, maybe CC the right people, etc.
+
+We will cover these components: Canvas: 2D, Canvas: WebGL, GFX: Color Management, Graphics, Graphics: Layers, Graphics: Text, Image Blocking, ImageLib, WebRender.
+
 = Schedule =
 
 See [https://firefoxgraphics.github.io/triage/ the triage schedule] to get an overview of who is responsible for triage this week, and how we did with past bugs.
