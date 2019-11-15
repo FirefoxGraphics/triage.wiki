@@ -498,6 +498,10 @@ We also have tracking bugs set up for some of the platforms we want to target an
 * wr-snap 
 * slow-frames
 
+== Performance ==
+
+There is a separate tracking page for [https://github.com/servo/webrender/wiki/Performance-triage WebRender performance bugs] that may be useful.
+
 = Frequently asked questions =
 ==Reporter reports the issue is no longer reproducible==
 When we do not know the exact code that fixed an issue, we don't mark it as FIXED. In this case we use WORKSFORME to indicate the issue is not longer reproducible.
