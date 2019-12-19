@@ -285,7 +285,7 @@ When the crash signature field in Bugzilla is populated, it will show a table su
 
 However just because a crash was first observed in a particular build does not mean that it was the build that introduced the issue. Depending on the reproduction frequency and how actively used the previous builds were, it could easily have been introduced several days prior. Additionally, we may be missing relevant signatures that either platform variations or previous morphs which would reveal an earlier starting point.
 
-You can go from a build ID to a pushlog by visiting https://hg.mozilla.org/mozilla-central/firefoxreleases. Click on the revision of the build ID and from there click on pushlog to previous. This will provide a summary of all new commits in the given build.
+You can go from a build ID to a pushlog by visiting https://hg.mozilla.org/mozilla-central/firefoxreleases. Click on the revision of the build ID and from there click on push id. This will provide a summary of all new commits in the given build.
 
 ==== Using blame ====
 
