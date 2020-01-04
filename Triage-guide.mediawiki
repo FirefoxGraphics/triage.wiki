@@ -478,10 +478,12 @@ As of March 2019, we started including WebRender bugs as part of our GFX triage 
 
 To find out where we have enabled WebRender check out: www.arewewebrenderyet.com
 
-For upcoming specific shipping targets view: https://wiki.mozilla.org/Platform/GFX/WebRender_Planning
+For upcoming specific shipping targets view (specifically the quarterly breakdown): https://wiki.mozilla.org/Platform/GFX/WebRender2020
 And if you think this looks out of date or is missing anything ping @jbonisteel.
 
-We have per-release metabugs that we are using to keep on top of bugs that we would like to fix for each release. Those are wr-71, wr-72, etc. Bugs blocking those metabugs will get regularly reviewed and triaged further based on importance. 
+We have per-release metabugs that we are using to keep on top of bugs that we would like to fix for each release. Those are wr-73, wr-74, etc. Bugs blocking those metabugs will get regularly reviewed and triaged further based on importance. 
+
+We have also created a metabug called wr-wild where we are tracking issues people are seeing in release but that we can't yet reproduce or determine what exactly is happening and we aren't yet able to try and target fixing them for a release. If you are doing triage, and aren't sure where to put something, block it against the metabug for the next release and it will be reviewed further.
 
 The same guidelines for prioritization in terms of whether something should be a P1-P5 apply to WebRender. As in, if you mark a bug as P1 in wr-71, that means it must get fixed for that release and would be considered a blocker. 
 
