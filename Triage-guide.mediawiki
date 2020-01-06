@@ -491,16 +491,16 @@ The same guidelines for prioritization in terms of whether something should be a
 
 We also have tracking bugs set up for some of the platforms we want to target and other important categories we want to track (such as performance). Please also add the appropriate tracking bug as you are doing your triage and please add more tracking bugs to this list if you create any:
 
-* [wr-intel](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-intel)
-* [wr-android](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-android)
-* [wr-android-mvp](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-android-mvp)
-* [wr-mac](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-mac)
-* [wr-linux](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-linux)
-* [wr-perf](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-perf)
-* [wr-snap](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-snap)
-* [wr-wild](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-wild)
-* [not-wr](https://bugzilla.mozilla.org/show_bug.cgi?id=not-wr)
-* [slow-frames](https://bugzilla.mozilla.org/show_bug.cgi?id=slow-frames)
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-intel wr-intel]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-android wr-android]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-android-mvp wr-android-mvp]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-mac wr-mac]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-linux wr-linux]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-perf wr-perf]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-snap wr-snap]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-wild wr-wild]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=not-wr not-wr]
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=slow-frames slow-frames]
 
 == Performance ==
 
