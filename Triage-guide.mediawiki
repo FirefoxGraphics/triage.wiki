@@ -194,12 +194,12 @@ This is a good first bit of information to needinfo the submitter for if they di
 This will all become important if/when someone investigates an issue further, and if we don't get it early on before the submitter loses interests or is unable to reproduce due to a change, we may never.
 
 Here is a quick template you can use to request the reporter's about:support:
-
+<pre>
 1. Enter about:support into the address bar.
 2. Click the Copy text to clipboard button.
 3. Paste the clipboard contents into a text editor like Notepad, and save the file.
 4. Click the Attach New File button above the description here to upload the file.
-
+</pre>
 
 == Duplicates and related bugs ==
 
