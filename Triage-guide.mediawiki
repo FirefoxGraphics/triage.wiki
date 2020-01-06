@@ -509,6 +509,7 @@ We also have tracking bugs set up for some of the platforms we want to target an
 * [https://bugzilla.mozilla.org/show_bug.cgi?id=wr-wild wr-wild]
 * [https://bugzilla.mozilla.org/show_bug.cgi?id=not-wr not-wr]
 * [https://bugzilla.mozilla.org/show_bug.cgi?id=slow-frames slow-frames]
+* https://bugzilla.mozilla.org/show_bug.cgi?id=webrender-site-issues webrender-site-issues]
 
 == Performance ==
 
