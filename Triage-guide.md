@@ -8,7 +8,7 @@ Some guidelines:
 
 * A good guideline should be ~15 minutes per bug, but some may need more time
 * This isn’t about finding a cause, and it isn’t about the full prioritization.
-* This is about noticing things sooner.
+* This is about noticing things sooner.https://bugzilla.mozilla.org/show_bug.cgi?id=1607018
 * This is about asking the bug author for info that may be missing or would help with the triage.
 * This is about asking for a regression range, or even getting one if you can reproduce the problem and you have time.
 * This is about finding people who might know more/be able to help if something is important
@@ -491,14 +491,16 @@ The same guidelines for prioritization in terms of whether something should be a
 
 We also have tracking bugs set up for some of the platforms we want to target and other important categories we want to track (such as performance). Please also add the appropriate tracking bug as you are doing your triage and please add more tracking bugs to this list if you create any:
 
-* wr-intel
-* wr-android
-* wr-android-mvp
-* wr-mac
-* wr-linux
-* wr-perf
-* wr-snap 
-* slow-frames
+* [wr-intel](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-intel)
+* [wr-android](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-android)
+* [wr-android-mvp](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-android-mvp)
+* [wr-mac](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-mac)
+* [wr-linux](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-linux)
+* [wr-perf](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-perf)
+* [wr-snap](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-snap)
+* [wr-wild](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-wild)
+* [not-wr](https://bugzilla.mozilla.org/show_bug.cgi?id=not-wr)
+* [slow-frames](https://bugzilla.mozilla.org/show_bug.cgi?id=slow-frames)
 
 == Performance ==
 
