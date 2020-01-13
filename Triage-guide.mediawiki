@@ -8,7 +8,7 @@ Some guidelines:
 
 * A good guideline should be ~15 minutes per bug, but some may need more time
 * This isn’t about finding a cause, and it isn’t about the full prioritization.
-* This is about noticing things sooner.https://bugzilla.mozilla.org/show_bug.cgi?id=1607018
+* This is about noticing things sooner.
 * This is about asking the bug author for info that may be missing or would help with the triage.
 * This is about asking for a regression range, or even getting one if you can reproduce the problem and you have time.
 * This is about finding people who might know more/be able to help if something is important
