@@ -144,6 +144,7 @@ These are some shared queries that may help you find related bugs, duplicates, a
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p2&sharer_id=505306 Unassigned P2 bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p3&sharer_id=505306 Unassigned P3 bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=runnamed&namedcmd=gfx-team-recent-triaged&list_id=14986236 Priority changed]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-regressionwindow-wanted&sharer_id=505306 Regression window wanted]
 
 = Needinfo vs cc =
 
