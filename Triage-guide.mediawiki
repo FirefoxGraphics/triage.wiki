@@ -19,7 +19,7 @@ General triaging at Mozilla information: https://firefox-bug-handling.mozilla.or
 
 See [https://firefoxgraphics.github.io/triage/ the triage schedule] to get an overview of who is responsible for triage this week, and how we did with past bugs.
 
-Note: if you ever need to change your scheduled week, you can reach out to team members and find someone to swap with.
+Note: if you ever need to change your scheduled week, you can reach out to team members and find someone to swap with. The system checks the "Graphics Triage" Google calendar for "[Incoming Triage] *FullName*", so all that is required is changing the calendar event's name.
 
 = Determining priority =
 
