@@ -92,13 +92,13 @@ If you don't know, just ask Jessie or a random person on the team to help you ch
 |-
 | General || Dzmitry Malyshau, Glenn Watson ||
 |-
-| API Integration || Alexis Beingessner, Dzmitry Malyshau ||
+| API Integration || Dzmitry Malyshau ||
 |-
 | Blob images || Jeff Muizelaar, Nicolas Silva || [https://bugzilla.mozilla.org/show_bug.cgi?id=1565231 1565231]
 |-
 | Device Management || Dzmitry Malyshau ||
 |-
-| Document Splitting || Alexis Beingessner || [https://bugzilla.mozilla.org/show_bug.cgi?id=1555977 1555977]
+| Document Splitting || Kartikaya Gupta || [https://bugzilla.mozilla.org/show_bug.cgi?id=1555977 1555977]
 |-
 | Picture Caching || Glenn Watson || [https://bugzilla.mozilla.org/show_bug.cgi?id=1567472 1567472]
 |-
@@ -106,7 +106,7 @@ If you don't know, just ask Jessie or a random person on the team to help you ch
 |-
 | Snapping || Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1540200 1540200] [https://bugzilla.mozilla.org/show_bug.cgi?id=1533292 1533292]
 |-
-| Text || Alexis Beingessner, Lee Salzman || [https://bugzilla.mozilla.org/show_bug.cgi?id=1544895 1544895]
+| Text || Lee Salzman || [https://bugzilla.mozilla.org/show_bug.cgi?id=1544895 1544895]
 |-
 |}
 
