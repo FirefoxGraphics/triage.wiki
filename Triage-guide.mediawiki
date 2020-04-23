@@ -42,6 +42,8 @@ It will not always be clear who should be the first person to investigate an iss
 
 If you don't know, just ask Jessie or a random person on the team to help you choose, or worst case, just choose Jeff M (sorry Jeff). Members of the team are encouraged to add themselves and/or update entries as they see fit, but particularly when this list was insufficient and you sought help in the selection. This list is expected to evolve as our projects and priorities evolve.
 
+In case you'd like extra eyes on this bug, you can make it block on the [https://bugzilla.mozilla.org/show_bug.cgi?id=1632611 wr-triage] metabug, which gets reviewed once per week on Thursdays.
+
 == General ==
 
 {| class="wikitable"
