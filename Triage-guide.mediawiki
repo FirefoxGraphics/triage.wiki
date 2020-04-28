@@ -21,21 +21,23 @@ See [https://firefoxgraphics.github.io/triage/ the triage schedule] to get an ov
 
 Note: if you ever need to change your scheduled week, you can reach out to team members and find someone to swap with. The system checks the "Graphics Triage" Google calendar for "[Incoming Triage] *FullName*", so all that is required is changing the calendar event's name.
 
-= Determining priority =
+= Determining severity =
 
-As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. 
+As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. The idea is this will help give a better indication of the health of a release. 
 
 {| class="wikitable"
 |-
-! Priority !! Description
+! Severity !! Description
 |-
-| P1 || We must fix this in the current release. This gets the attention of release management.
+| S1 || Catastrophic - Blocks development/testing, may impact more than 25% of users, causes data loss, potential chemspill, and no workaround available.
 |-
-| P2 || We should fix this in either the next, or the following, releases.
+| S2 || Serious - Major Functionality/product severely impaired and a satisfactory workaround doesn't exist
 |-
-| P3 || We should fix this, but can ship or have been shipping without. (Backlog)
+| S3 || Normal -  Blocks non-critical functionality and a work around exists
 |-
-| P5 || We should fix this, but it will likely never be a priority. We accept patches.
+| S4 || Small/Trivial - minor significance, cosmetic issues, low or no impact to users
+|-
+| N/A || Not applicable - Only applies to bugs of type Task or Enhancement.
 |}
 
 = Who should investigate further =
