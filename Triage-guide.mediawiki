@@ -495,10 +495,10 @@ As of March 2019, we started including WebRender bugs as part of our GFX triage 
 
 To find out where we have enabled WebRender check out: www.arewewebrenderyet.com
 
-For upcoming specific shipping targets view (specifically the quarterly breakdown): https://wiki.mozilla.org/Platform/GFX/WebRender2020
+For upcoming specific shipping targets view (specifically the quarterly breakdown): https://wiki.mozilla.org/Platform/GFX/
 And if you think this looks out of date or is missing anything ping @jbonisteel.
 
-We have per-release metabugs that we are using to keep on top of bugs that we would like to fix for each release. Those are wr-73, wr-74, etc. We will be doing a weekly review of in those metabugs so they will be triaged further and action taken, if necessary. 
+We have per-release metabugs that we are using to keep on top of bugs that we would like to fix for each release. Those are wr-73, wr-74, etc. We will be doing a weekly review of in those metabugs so they will be triaged further and action taken, if necessary. If you encounter a bug you think is potentially important but you aren't sure what to do about it,  block it against the wr-triage metabug and Jeff, Jessie and Kris will look at that on a weekly basis 
 
 We have also created a metabug called wr-wild where we are tracking issues people are seeing in release but that we can't yet reproduce or determine what exactly is happening and we aren't yet able to try and target fixing them for a release. If you are doing triage, and aren't sure where to put something, block it against the metabug for the next release and it will be reviewed further.
 
