@@ -23,6 +23,8 @@ Note: if you ever need to change your scheduled week, you can reach out to team 
 
 = Determining priority =
 
+As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. 
+
 {| class="wikitable"
 |-
 ! Priority !! Description
