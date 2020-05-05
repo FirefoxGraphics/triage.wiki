@@ -21,9 +21,12 @@ See [https://firefoxgraphics.github.io/triage/ the triage schedule] to get an ov
 
 Note: if you ever need to change your scheduled week, you can reach out to team members and find someone to swap with. The system checks the "Graphics Triage" Google calendar for "[Incoming Triage] *FullName*", so all that is required is changing the calendar event's name.
 
-= Determining severity =
+= Determining severity and tracking status =
 
-As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. The idea is this will help give a better indication of the health of a release. 
+As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. For defects, the tracking status also needs to be set on top of severity.
+The idea is this will help give a better indication of the health of a release. 
+
+== Severity ==
 
 {| class="wikitable"
 |-
@@ -39,6 +42,40 @@ As of May 2020, Firefox has changed the approach around triaging bugs to be focu
 |-
 | N/A || Not applicable - Only applies to bugs of type Task or Enhancement.
 |}
+
+== Tracking Status (defects only) ==
+
+Tracking status indicates in which releases the defect is present. For a defect to be considered as triaged, the tracking status for the latest active releases needs to be set, meaning nightly, beta, release and esr.
+For example, if NN is current nightly release, trackins status needs to be set for FirefoxNN, FirefoxNN-1, FirefoxNN-2 and Firefox_esrXX.
+The options are:
+
+{| class="wikitable"
+|-
+! Severity !! Description
+|-
+| — || we don’t know whether Firefox N is affected
+|-
+| ? || we don’t know whether Firefox N is affected, but we want to find out.
+|-
+| affected || present in this release
+|-
+| unaffected || not present in this release
+|-
+| fixed || a contributor has landed a fix to address the issue
+|-
+| verified || the fix has been verified by QA or other contributors
+|-
+| disabled || the fix or the feature has been backed out or disabled
+|-
+| verified disabled || QA or other contributors confirmed the fix or the feature has been backed out or disabled
+|-
+| wontfix || we have decided not to accept/uplift a fix for this release cycle (it is not the same as the bug resolution WONTFIX). This can also mean that we don’t know how to fix that and will ship with this bug
+|-
+| fix-optional || we would take a fix for the current release but don’t consider it as important/blocking for the release
+|}
+
+
+
 
 = Who should investigate further =
 
