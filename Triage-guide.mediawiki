@@ -51,7 +51,7 @@ The options are:
 
 {| class="wikitable"
 |-
-! Severity !! Description
+! Status !! Description
 |-
 | — || we don’t know whether Firefox N is affected
 |-
