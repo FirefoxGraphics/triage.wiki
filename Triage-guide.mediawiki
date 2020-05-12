@@ -23,10 +23,10 @@ Note: if you ever need to change your scheduled week, you can reach out to team 
 
 = Determining severity and tracking status =
 
-As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. For defects, the tracking status also needs to be set on top of severity.
+As of May 2020, Firefox has changed the approach around triaging bugs to be focused on severity rather than priority. 
 The idea is this will help give a better indication of the health of a release. 
 
-== Severity ==
+== Severity (Mandatory) ==
 
 {| class="wikitable"
 |-
@@ -40,13 +40,13 @@ The idea is this will help give a better indication of the health of a release.
 |-
 | S4 || Small/Trivial - minor significance, cosmetic issues, low or no impact to users
 |-
-| N/A || Not applicable - Only applies to bugs of type Task or Enhancement.
+| N/A || Not applicable - Only valid for bugs of type Task or Enhancement.
 |}
 
-== Tracking Status (defects only) ==
+== Tracking Status (optional) ==
 
-Tracking status indicates in which releases the defect is present. For a defect to be considered as triaged, the tracking status for the latest active releases needs to be set, meaning nightly, beta, release and esr.
-For example, if NN is current nightly release, trackins status needs to be set for FirefoxNN, FirefoxNN-1, FirefoxNN-2 and Firefox_esrXX.
+Tracking status indicates in which releases the defect is present. 
+
 The options are:
 
 {| class="wikitable"
