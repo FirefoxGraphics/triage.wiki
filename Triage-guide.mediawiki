@@ -191,7 +191,7 @@ These are some shared queries that may help you find related bugs, duplicates, a
 
 = Needinfo vs cc =
 
-Most people receive a significant amount of bugmail, and may well subscribe to most changes within the component. It is easy to lose track of merely being cc'ed on a bug. Thus for P1 or P2 bugs, one should always complete triage with a needinfo. If you believe an issue should be a P3 or lower, but have some doubt on whether it should actually be higher priority, or you are otherwise certain about who needs to investigate, then a needinfo is also appropriate.
+Most people receive a significant amount of bugmail, and may well subscribe to most changes within the component. It is easy to lose track of merely being cc'ed on a bug. Thus for S1 or S2 bugs, one should always complete triage with a needinfo. If you believe an issue should be a S3(normal) or lower, but have some doubt on whether it should actually be higher severity, or you are otherwise certain about who needs to investigate, then a needinfo is also appropriate.
 
 = Keywords =
 
