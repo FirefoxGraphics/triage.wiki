@@ -32,11 +32,17 @@ The idea is this will help give a better indication of the health of a release.
 |-
 ! Severity !! Description
 |-
-| S1 || Catastrophic - Blocks development/testing, may impact more than 25% of users, causes data loss, potential chemspill, and no workaround available.
+| S1 || Catastrophic - Blocks development/testing, may impact more than 25% of users, causes data loss, potential chemspill, and no workaround available. Useful ways to consider framing this:
+* This is a change that must be uplifted to beta, and possibly a point release. This is a train unto itself.
+* The uplift risk is immaterial and the reward is very high. Providing an STR for QA to verify it is reasonably easy, and the harm suffered is clear.
 |-
-| S2 || Serious - Major Functionality/product severely impaired and a satisfactory workaround doesn't exist
+| S2 || Serious - Major Functionality/product severely impaired and a satisfactory workaround doesn't exist. Use ways to consider framing this:
+* This is a change that if ready in time, we would uplift to beta, but can otherwise ride the trains. We would not spin a point release for it.
+* The uplift risk is low/medium, and the reward is medium/high. Providing an STR for QA to verify it is reasonably easy, and the harm suffered is clear.
 |-
-| S3 || Normal -  Blocks non-critical functionality and a work around exists
+| S3 || Normal -  Blocks non-critical functionality and a work around exists. Useful ways to consider framing this:
+* We would only uplift if the risk is low/trivial, and the reward is high. This can ride the trains.
+* STR may be unclear or difficult to reproduce.
 |-
 | S4 || Small/Trivial - minor significance, cosmetic issues, low or no impact to users
 |-
