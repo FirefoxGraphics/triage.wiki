@@ -36,7 +36,7 @@ The idea is this will help give a better indication of the health of a release.
 * This is a change that must be uplifted to beta, and possibly a point release. This is a train unto itself.
 * The uplift risk is immaterial and the reward is very high. Providing an STR for QA to verify it is reasonably easy, and the harm suffered is clear.
 |-
-| S2 || Serious - Major Functionality/product severely impaired and a satisfactory workaround doesn't exist. Use ways to consider framing this:
+| S2 || Serious - Major Functionality/product severely impaired and a satisfactory workaround doesn't exist. Useful ways to consider framing this:
 * This is a change that if ready in time, we would uplift to beta, but can otherwise ride the trains. We would not spin a point release for it.
 * The uplift risk is low/medium, and the reward is medium/high. Providing an STR for QA to verify it is reasonably easy, and the harm suffered is clear.
 |-
