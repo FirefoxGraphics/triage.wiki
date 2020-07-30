@@ -180,19 +180,19 @@ These are some shared queries that may help you find related bugs, duplicates, a
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent&sharer_id=505306&list_id=14850797 All]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-closed&sharer_id=505306 Closed bugs]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-open&sharer_id=505306 Open bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p1&sharer_id=505306 P1 bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p2&sharer_id=505306 P2 bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p3&sharer_id=505306 P3 bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p5&sharer_id=505306 P5 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p1&sharer_id=505306 S1 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p2&sharer_id=505306 S2 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p3&sharer_id=505306 S3 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-p5&sharer_id=505306 S5 bugs]
 
 == Recently modified and within a graphics component ==
 
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-duplicates&sharer_id=505306 Closed as duplicates]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-meta&sharer_id=505306 Meta bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p1&sharer_id=505306 Unassigned P1 bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p2&sharer_id=505306 Unassigned P2 bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p3&sharer_id=505306 Unassigned P3 bugs]
-* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=runnamed&namedcmd=gfx-team-recent-triaged&list_id=14986236 Priority changed]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p1&sharer_id=505306 Unassigned S1 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p2&sharer_id=505306 Unassigned S2 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-recent-unassigned-p3&sharer_id=505306 Unassigned S3 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=runnamed&namedcmd=gfx-team-recent-triaged&list_id=14986236 Severity changed]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-regressionwindow-wanted&sharer_id=505306 Regression window wanted]
 
 = Needinfo vs cc =
