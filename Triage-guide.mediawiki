@@ -195,6 +195,13 @@ These are some shared queries that may help you find related bugs, duplicates, a
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=runnamed&namedcmd=gfx-team-recent-triaged&list_id=14986236 Severity changed]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=gfx-team-regressionwindow-wanted&sharer_id=505306 Regression window wanted]
 
+== WebRender triage review aids ==
+
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-created-15d&sharer_id=505306 New in last 15 days]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-created-8d&sharer_id=505306 New in last 8 days]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-no-meta-30d&sharer_id=505306 Not blocked against another bug, new in the last 30 days]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-s1-s2-open&sharer_id=505306 Open S1 and S2 bugs]
+
 = Needinfo vs cc =
 
 Most people receive a significant amount of bugmail, and may well subscribe to most changes within the component. It is easy to lose track of merely being cc'ed on a bug. Thus for S1 or S2 bugs, one should always complete triage with a needinfo. If you believe an issue should be a S3(normal) or lower, but have some doubt on whether it should actually be higher severity, or you are otherwise certain about who needs to investigate, then a needinfo is also appropriate.
