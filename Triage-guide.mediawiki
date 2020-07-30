@@ -201,6 +201,7 @@ These are some shared queries that may help you find related bugs, duplicates, a
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-created-8d&sharer_id=505306 New in last 8 days]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-no-meta-30d&sharer_id=505306 Not blocked against another bug, new in the last 30 days]
 * [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-s1-s2-open&sharer_id=505306 Open S1 and S2 bugs]
+* [https://bugzilla.mozilla.org/buglist.cgi?cmdtype=dorem&remaction=run&namedcmd=wr-triage-no-severity&sharer_id=505306 Bugs with severity not set, older than 7 days]
 
 = Needinfo vs cc =
 
