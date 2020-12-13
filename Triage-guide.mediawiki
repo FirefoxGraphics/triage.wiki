@@ -414,6 +414,8 @@ When you have a set of crash reports, it can be useful to see if this correlates
 | App notes ||  this contains a bit of random information (explain various codes and modifiers +-?)
 |-
 | Moz crash reason || useful for assertions, sometimes they contain different bits of information, e.g. Rust assertion include the parameters
+|-
+| DeviceResetReason || the last reset reason code, if applicable; note that not all device resets are logged to the critical log
 |}
 
 ==== Security ====
