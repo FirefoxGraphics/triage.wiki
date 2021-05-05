@@ -579,7 +579,7 @@ We also have tracking bugs set up for some of the platforms we want to target an
 * [https://bugzilla.mozilla.org/show_bug.cgi?id=slow-frames slow-frames]
 * [https://bugzilla.mozilla.org/show_bug.cgi?id=webrender-site-issues webrender-site-issues]
 
-See also the [https://github.com/FirefoxGraphics/triage/wiki/Meta-Bugs Meta Bugs] page.
+See also the [https://github.com/FirefoxGraphics/triage/wiki/Meta-bugs Meta Bugs] page.
 
 == Performance ==
 
