@@ -13,7 +13,7 @@ Some guidelines:
 * This is about asking for a regression range, or even getting one if you can reproduce the problem and you have time.
 * This is about finding people who might know more/be able to help if something is important
 
-General triaging at Mozilla information: https://firefox-bug-handling.mozilla.org/triage-bugzilla
+General triaging at Mozilla information: https://firefox-source-docs.mozilla.org/bug-mgmt/policies/triage-bugzilla.html
 
 = Schedule =
 
@@ -97,7 +97,7 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 ! Area !! Suggestions !! Examples
 |-
-| ANGLE || Jeff Gilbert || 
+| ANGLE || Kelsey Gilbert || 
 |-
 | APZ (Scrolling) || Botond Ballo, Kartikaya Gupta ||
 |-
@@ -125,7 +125,7 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 | Videos || Sotaro Ikeda || [https://bugzilla.mozilla.org/show_bug.cgi?id=1558100 1558100]
 |-
-| WebGL || Jeff Gilbert ||
+| WebGL || Kelsey Gilbert ||
 |-
 | WebGPU || Dzmitry Malyshau ||
 |-
