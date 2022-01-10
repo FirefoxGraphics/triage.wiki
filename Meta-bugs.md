@@ -111,3 +111,4 @@
 |1707596| [unnamed](https://bugzilla.mozilla.org/show_bug.cgi?id=1707596)	| Too much GPU process fallback  |
 |1709600| [unnamed](https://bugzilla.mozilla.org/show_bug.cgi?id=1709600)	| Timeouts in mozilla::layers::LockD3DTexture<T>  |
 |1709716| [wr-3d-transform](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-3d-transform) 	| 3D transforms and preserve-3d issues in WebRender  |
+| 1749376 | [wr-refresh-rate](https://bugzilla.mozilla.org/show_bug.cgi?id=wr-refresh-rate) | Refresh-rate issues in WebRender |
