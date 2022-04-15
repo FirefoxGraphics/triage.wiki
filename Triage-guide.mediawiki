@@ -113,6 +113,8 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 | Images || Timothy Nikkel, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1550523 1550523]
 |- 
+| SVG || Nical ||
+|-
 | Linux || Andrew Osmond, ''Martin Stransky'' ||
 |-
 | MacOS || Jeff Muizelaar ''Markus Stange'' ||
@@ -127,7 +129,7 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 | WebGL || Kelsey Gilbert ||
 |-
-| WebGPU || Dzmitry Malyshau ||
+| WebGPU || Jim Blandy ||
 |-
 | Windows || Sotaro Ikeda ||
 |-
@@ -139,13 +141,9 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 ! Area !! Suggestions !! Examples
 |-
-| General || Dzmitry Malyshau, Glenn Watson ||
-|-
-| API Integration || Dzmitry Malyshau ||
+| General || Glenn Watson ||
 |-
 | Blob images || Jeff Muizelaar, Nicolas Silva || [https://bugzilla.mozilla.org/show_bug.cgi?id=1565231 1565231]
-|-
-| Device Management || Dzmitry Malyshau ||
 |-
 | Document Splitting || Kartikaya Gupta || [https://bugzilla.mozilla.org/show_bug.cgi?id=1555977 1555977]
 |-
