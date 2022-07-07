@@ -99,39 +99,39 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 | ANGLE || Kelsey Gilbert || 
 |-
-| APZ (Scrolling) || Botond Ballo, Kartikaya Gupta ||
+| APZ (Scrolling) || ''Botond Ballo'' ||
 |-
 | Android || Jamie Nicol ||
 |-
-| Canvas || Lee Salzman ||
+| Canvas || Lee Salzman, Andrew Osmond (Offscreen) ||
 |-
 | Color Management || Jeff Muizelaar, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1284225 1284225] [https://bugzilla.mozilla.org/show_bug.cgi?id=1358664 1358664]
 |-
 | Compositing || Sotaro Ikeda, ''Markus Stange'' ||
 |-
-| Display Lists || Miko Mynttinen || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533815 1533815]
+| Display Lists || ''Timothy Nikkel'' || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533815 1533815]
 |-
-| Images || Timothy Nikkel, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1550523 1550523]
+| Images || ''Timothy Nikkel'', Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1550523 1550523]
 |- 
-| SVG || Nical ||
+| SVG || Nicolas Silva ||
 |-
-| Linux || Andrew Osmond, ''Martin Stransky'' ||
+| Linux || ''Martin Stransky'', ''Robert Mader'' ||
 |-
 | MacOS || Jeff Muizelaar ''Markus Stange'' ||
 |-
-| Protocols (IPDL) || Kartikaya Gupta, Sotaro Ikeda, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296] [https://bugzilla.mozilla.org/show_bug.cgi?id=1400637 1400637]
+| Protocols (IPDL) || ''Sotaro Ikeda'', Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296] [https://bugzilla.mozilla.org/show_bug.cgi?id=1400637 1400637]
 |-
 | Skia || Lee Salzman ||
 |-
 | Text || ''Jonathan Kew'', Lee Salzman ||
 |-
-| Videos || Sotaro Ikeda || [https://bugzilla.mozilla.org/show_bug.cgi?id=1558100 1558100]
+| Videos || ''Sotaro Ikeda'' || [https://bugzilla.mozilla.org/show_bug.cgi?id=1558100 1558100]
 |-
 | WebGL || Kelsey Gilbert ||
 |-
 | WebGPU || Jim Blandy ||
 |-
-| Windows || Sotaro Ikeda ||
+| Windows || ''Sotaro Ikeda'' ||
 |-
 |}
 
@@ -145,13 +145,9 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 | Blob images || Jeff Muizelaar, Nicolas Silva || [https://bugzilla.mozilla.org/show_bug.cgi?id=1565231 1565231]
 |-
-| Document Splitting || Kartikaya Gupta || [https://bugzilla.mozilla.org/show_bug.cgi?id=1555977 1555977]
-|-
 | Picture Caching || Glenn Watson || [https://bugzilla.mozilla.org/show_bug.cgi?id=1567472 1567472]
 |-
-| Plane Splitting (3D Context) || Dzmitry Malyshau || [https://bugzilla.mozilla.org/show_bug.cgi?id=1525641 1525641]
-|-
-| Snapping || Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1540200 1540200] [https://bugzilla.mozilla.org/show_bug.cgi?id=1533292 1533292]
+| Snapping || Glenn Watson, Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1540200 1540200] [https://bugzilla.mozilla.org/show_bug.cgi?id=1533292 1533292]
 |-
 | Text || Lee Salzman || [https://bugzilla.mozilla.org/show_bug.cgi?id=1544895 1544895]
 |-
@@ -162,8 +158,6 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 {| class="wikitable"
 |-
 ! Area !! Former Suggestions !! Examples
-|-
-| Off Main Thread Painting (OMTP) || Ryan Hunt ||
 |-
 | Printing || ||
 |-
