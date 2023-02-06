@@ -117,7 +117,7 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 | Linux || ''Martin Stransky'', ''Robert Mader'' ||
 |-
-| MacOS || Jeff Muizelaar ''Markus Stange'' ||
+| MacOS || Brad Werth, Jeff Muizelaar, ''Markus Stange'' ||
 |-
 | Protocols (IPDL) || ''Sotaro Ikeda'', Andrew Osmond || [https://bugzilla.mozilla.org/show_bug.cgi?id=1533296 1533296] [https://bugzilla.mozilla.org/show_bug.cgi?id=1400637 1400637]
 |-
@@ -141,7 +141,7 @@ In case you'd like extra eyes on a bug, you can make it block on the [https://bu
 |-
 ! Area !! Suggestions !! Examples
 |-
-| General || Glenn Watson ||
+| General || Glenn Watson, Ashley Hale ||
 |-
 | Blob images || Jeff Muizelaar, Nicolas Silva || [https://bugzilla.mozilla.org/show_bug.cgi?id=1565231 1565231]
 |-
